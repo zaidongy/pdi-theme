@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_theme_customization">
+    <sys_ux_theme_customization action="INSERT_OR_UPDATE">
+        <customization>{
+  "colors": [
+    {
+      "id": "isSecondaryColorUpdated",
+      "value": true,
+      "type": "secondary_color_updated"
+    },
+    {
+      "id": "--now-color_background--primary",
+      "value": "255, 255, 255",
+      "type": "color_hook_overridden"
+    },
+    {
+      "id": "--now-color_surface--brand",
+      "value": "0, 0, 0",
+      "type": "color_hook_overridden"
+    },
+    {
+      "id": "--now-color_surface--divider",
+      "value": "0, 41, 145",
+      "type": "color_hook_overridden"
+    },
+    {
+      "id": "--now-color_secondary-nav--brand",
+      "value": "96, 205, 255",
+      "type": "color_hook_overridden"
+    },
+    {
+      "id": "--now-color--link",
+      "value": "66, 98, 254",
+      "type": "color_hook_overridden"
+    }
+  ],
+  "feedback": [],
+  "groupName": "",
+  "imagery": [],
+  "initialValues": {}
+}</customization>
+        <name>PDI Theme</name>
+        <sys_class_name>sys_ux_theme_customization</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-16 15:12:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>1f3b5e2783c66ad0ceda52e0deaad316</sys_id>
+        <sys_mod_count>30</sys_mod_count>
+        <sys_name>PDI Theme</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="PDI Theme" source="x_820676_pdi_theme">1f6a1a6383c66ad0ceda52e0deaad38d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="PDI Theme">1f6a1a6383c66ad0ceda52e0deaad38d</sys_scope>
+        <sys_update_name>sys_ux_theme_customization_1f3b5e2783c66ad0ceda52e0deaad316</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-18 00:17:18</sys_updated_on>
+        <theme display_value="PDI Theme">cb3bd66383c66ad0ceda52e0deaad3e8</theme>
+    </sys_ux_theme_customization>
+</record_update>

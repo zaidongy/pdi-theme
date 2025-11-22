@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_theme_asset">
+    <sys_ux_theme_asset action="INSERT_OR_UPDATE">
+        <category>image</category>
+        <name>paypal-mark-monotone-transparent</name>
+        <sys_class_name>sys_ux_theme_asset</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-16 15:30:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6a6f1e2f83c66ad0ceda52e0deaad32b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>paypal-mark-monotone-transparent</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="PDI Theme" source="x_820676_pdi_theme">1f6a1a6383c66ad0ceda52e0deaad38d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="PDI Theme">1f6a1a6383c66ad0ceda52e0deaad38d</sys_scope>
+        <sys_update_name>sys_ux_theme_asset_6a6f1e2f83c66ad0ceda52e0deaad32b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-16 15:31:21</sys_updated_on>
+    </sys_ux_theme_asset>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <encryption_context/>
+        <file_name>paypal-mark-monotone-transparent.png</file_name>
+        <hash>610ecb7231f10681b71521c31d67b5cd215df378f71a2f6728c013665a6d1179</hash>
+        <image_height>49</image_height>
+        <image_width>48</image_width>
+        <size_bytes>777</size_bytes>
+        <size_compressed>800</size_compressed>
+        <state>available</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-16 15:31:22</sys_created_on>
+        <sys_id>0f8f92a7830a6ad0ceda52e0deaad387</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-16 15:31:22</sys_updated_on>
+        <table_name>sys_ux_theme_asset</table_name>
+        <table_sys_id>6a6f1e2f83c66ad0ceda52e0deaad32b</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="paypal-mark-monotone-transparent.png" sys_id="0f8f92a7830a6ad0ceda52e0deaad387">0f8f92a7830a6ad0ceda52e0deaad387</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-16 15:31:22</sys_created_on>
+        <sys_id>4f8f92a7830a6ad0ceda52e0deaad387</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>AQkD9vyJUE5HDQoaCgAAAA1JSERSAAAAMAAAADEIBgAAAJxeKiIAAAAJcEhZcwAACxMAAAsTAQCanBgAAAABc1JHQgCuzhzpAAAABGdBTUEAALGPC/xhBQAAAp5JREFUeAHtmT1vE0EQhl8jpAAFoYlFE2l7Cj46OpeUVLT8CP5A/gENfX4CoqOkMi1NhPhMwCiKQvhICmILpGNGviB02bt9Z2/HspQ80sjReSLPOzszu3cHnHPO2WYAI1VVBfnYFAvIY0fsp9gzsReDwWAHi0QEbFRl2ayTsjABT6vybIvdRwYXYOcayhPENDEPYSSnB37AR8QJt6UvXrHOphWQ4DVwz+CVxxZnawndgj8jSdSIdV5GAQrdC1YBAYthxDpehI2bhM9bsTewsyp2Wew6DH1mFcCU0EfkcVjbntgV6YMbMo22Uv9ElxA5gX7X1pd9sXvymw/ELnU5WnqAyf4RyjCtP9fFOkVYBDB1eYgyHPz395rY3TbH0ivwC2VoJuKOrMJ6zNEigJlAJUpIm3gauR5dBYuAQPj0bWAN/FPLd8NYLyxbE39APPvKitjV5kVKgChngu/bwJr5g4TPsHmB3cgC4XOMPP5gnvk9wvfU6rACvFZA74312DEl/WfNC6yAkhNIM67Z/oa5ABo5Wkya11gBzCb2Tuwz5gG2MQWf7SaT2MWSJfQa+X3AED3YJacQeYjbhW/wR20nU2aMMtn3DF4Zt31RSsAu/Bh33RcwAgLh8x0+bEnwL7scmCZmRqjHCoxTwSuMgED4lBTwBfPgJ4xzp4B6AgV0c4z+Tayb4Hs1NvATUitQqoE1wOeIHzdmEvQMmaQEMDsw08DmzLKkplDJFXAhJSAgDbMC+3AiVUIbYlXCZxtpSj2tOIX5/UATmVSPEi7apE/gRM4bmn9I8EPCza18lF4CELnJjpA9Ihn6CmBW4Csc6StgjfBZ6hJaJXzc9gDFvQdkAi3nCsgE0idlKwk31/pXeu0D+hYF7WWkTx/0DORaQn8BuphdGgfMutMAAAAASUVORK5CYII+qauxCQMAAA==</data>
+        <length>1056</length>
+        <position>1</position>
+        <sys_attachment display_value="paypal-mark-monotone-transparent.png" sys_id="0f8f92a7830a6ad0ceda52e0deaad387">0f8f92a7830a6ad0ceda52e0deaad387</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-16 15:31:22</sys_created_on>
+        <sys_id>cf8f92a7830a6ad0ceda52e0deaad387</sys_id>
+    </sys_attachment_doc>
+</record_update>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="m2m_style_asset">
+    <m2m_style_asset action="INSERT_OR_UPDATE">
+        <asset display_value="paypal-mark-monotone-transparent">6a6f1e2f83c66ad0ceda52e0deaad32b</asset>
+        <properties>{
+  "position": "header_logo"
+}</properties>
+        <style display_value="Imagery">433b1e2783c66ad0ceda52e0deaad378</style>
+        <sys_class_name>m2m_style_asset</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-06-16 15:30:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2a6f1e2f83c66ad0ceda52e0deaad333</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="PDI Theme" source="x_820676_pdi_theme">1f6a1a6383c66ad0ceda52e0deaad38d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="PDI Theme">1f6a1a6383c66ad0ceda52e0deaad38d</sys_scope>
+        <sys_update_name>m2m_style_asset_2a6f1e2f83c66ad0ceda52e0deaad333</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-06-16 15:30:47</sys_updated_on>
+    </m2m_style_asset>
+</record_update>
